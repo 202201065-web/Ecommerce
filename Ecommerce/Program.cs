@@ -31,6 +31,7 @@ namespace Ecommerce
                 .WithStaticAssets();
 
             app.Run();
+            
         }
     }
 }
